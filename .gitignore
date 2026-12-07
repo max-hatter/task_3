@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+.idea/
+.vscode/
+
+__pycache__/
+*.py[cod]
+*.so
+
+.pytest_cache/
+
+*.bin
+out.bin
